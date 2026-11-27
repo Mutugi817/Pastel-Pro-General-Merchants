@@ -6,6 +6,4 @@ frontend/dist/
 .DS_Store
 /uploads/products/*
 !/uploads/products/.gitkeep
-/uploads/branding/*
-!/uploads/branding/.gitkeep
-product-images/
+
