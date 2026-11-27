@@ -1,0 +1,3 @@
+ALTER TABLE business_settings
+  ADD COLUMN IF NOT EXISTS favicon_url TEXT NOT NULL DEFAULT '',
+  ADD COLUMN IF NOT EXISTS footer_description TEXT NOT NULL DEFAULT '';

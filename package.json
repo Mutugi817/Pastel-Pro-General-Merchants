@@ -1,0 +1,40 @@
+{
+  "name": "pastel-pro-merchants",
+  "version": "5.9.9",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "db:init": "node src/db/init.js",
+    "db:seed": "node src/db/seed.js",
+    "build": "npm run build --prefix frontend",
+    "check": "node scripts/check.js && npm run build --prefix frontend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "db:apply": "node src/db/apply.js",
+    "db:check": "node src/db/check.js",
+    "storage:check": "node scripts/check-image-provider.js",
+    "products:seed": "node scripts/seed-products-from-folder.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1166.0",
+    "@fastify/cors": "11.4.1",
+    "@fastify/helmet": "13.2.0",
+    "@fastify/jwt": "10.2.7",
+    "@fastify/multipart": "10.1.8",
+    "@fastify/rate-limit": "11.2.2",
+    "@fastify/static": "10.1.10",
+    "bcryptjs": "3.0.3",
+    "cloudinary": "2.11.0",
+    "dotenv": "18.0.10",
+    "fastify": "5.12.8",
+    "nodemailer": "10.5.0",
+    "pdfkit": "0.20.2",
+    "pg": "8.23.1",
+    "qrcode": "1.5.4",
+    "sharp": "0.35.5"
+  }
+}
